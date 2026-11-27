@@ -4,10 +4,10 @@
 
 All notable changes to this repository, newest first.
 
-## 2026-11-27, six new projects
+## 2026-11-27, seven new projects
 
-- Added to the hub: bike demand forecasting (time series), newsgroups text classification (NLP), credit card fraud detection, MovieLens recommender, dry bean classification with explainability, Telco churn survival analysis.
-- Results table now has 9 projects with metrics copied from each repository's own results, including where models are tied within noise.
+- Added to the hub: Fashion-MNIST with classical ML (image classification), bike demand forecasting (time series), newsgroups text classification (NLP), credit card fraud detection, MovieLens recommender, dry bean classification with explainability, Telco churn survival analysis.
+- Results table now has 10 projects with metrics copied from each repository's own results, including where models are tied within noise.
 - Updated the common-practice summary, skills and tools.
 
 ## 2026-11-27 overhaul
