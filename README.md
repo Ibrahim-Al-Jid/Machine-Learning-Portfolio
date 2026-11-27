@@ -1,56 +1,39 @@
-# 🤖 Machine Learning Projects Portfolio
+# Machine Learning Portfolio
 
-Welcome to my Machine Learning Portfolio Repository.
+**English** | [العربية](README.ar.md)
 
-This repository serves as a centralized index for my machine learning projects.  
-Each project is implemented as a separate repository and demonstrates a complete end-to-end machine learning pipeline including data preprocessing, modeling, evaluation, and business insights.
+Three end-to-end machine learning projects: one classification, one regression, one clustering. Each lives in its own repository with an executed notebook, a reusable `src/` script, saved results and a short methodology note. This repository is the entry point.
 
-The portfolio covers:
+## Projects at a glance
 
-- Supervised Learning (Classification & Regression)
-- Unsupervised Learning (Clustering)
-- Model Evaluation & Comparison
-- Business-Oriented Problem Solving
+| # | Project | Task | Best model | Real result | Repo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Bank term deposit prediction | Classification | Gradient boosting | ROC-AUC 0.814, PR-AUC 0.495 (baseline 0.113). Top 10% of scored clients holds 47% of all subscribers (4.7x lift). | [bank-term-deposit-prediction](https://github.com/Ibrahim-Al-Jid/bank-term-deposit-prediction) |
+| 2 | Audi used-car price prediction | Regression | Gradient boosting (tuned) | MAE about GBP 1,570 (6.9% average error) on held-out cars. Guessing the median price gives GBP 8,340. | [audi-car-price-prediction](https://github.com/Ibrahim-Al-Jid/audi-car-price-prediction) |
+| 3 | BigMart customer segmentation | Clustering | K-Means (k = 5) | 5 business segments, silhouette 0.280. Grocery stores hold 12.6% of rows but 1.9% of revenue. | [bigmart-customer-segmentation](https://github.com/Ibrahim-Al-Jid/bigmart-customer-segmentation) |
 
----
+Numbers are taken from each repository's own results. Each project explains how the metric was measured and where it is weak.
 
-# 📂 Projects Summary
+## What the projects have in common
 
-| # | Project Name | Type | Problem Statement | Techniques Used | Repository Link |
-|---|--------------|------|------------------|-----------------|----------------|
-| 1 | Bank Term Deposit Subscription Prediction | Classification | Predict whether a bank client will subscribe to a term deposit | Logistic Regression, Naive Bayes, SMOTE, PCA, ROC Curve, Cross Validation | [View Project](https://github.com/ihamdy719/Bank-Term-Deposit-Subscription-Prediction) |
-| 2 | Audi Car Price Prediction | Regression | Predict the selling price of Audi cars based on vehicle features | Linear Regression, Decision Tree, Random Forest, IQR Outlier Removal | [View Project](https://github.com/ihamdy719/Audi-Car-Price-Prediction) |
-| 3 | BigMart Sales Customer Segmentation | Clustering | Segment sales/customer behavior to extract business insights | K-Means, DBSCAN, PCA, Silhouette Score | [View Project](https://github.com/ihamdy719/BigMart-Sales-Customer-Segmentation) |
+- **No leakage.** Scaling and encoding happen inside a scikit-learn `Pipeline`, fitted on training data only.
+- **Honest evaluation.** Data is split before anything is fitted, models are compared with cross-validation, and the test set is used once. Every regression and classification result comes with a baseline.
+- **Metrics that match the problem.** PR-AUC and lift for an imbalanced campaign, pounds of error for prices, silhouette plus business profiles for clusters.
+- **Real data problems fixed, not hidden.** Examples: a feature that is only known after the outcome was excluded, outlier trimming that deleted the expensive cars was removed, impossible zeros were treated as missing.
+- **Reproducible.** Each repository has `requirements.txt`, a script that regenerates the results, and an English and Arabic README.
 
----
+## Skills shown
 
-# 🛠️ Tools & Technologies
+Data cleaning and auditing, feature engineering, pipelines, cross-validation, hyperparameter search, imbalanced classification, threshold choice from business economics, regression with a log target, PCA, K-Means, DBSCAN, error analysis and communicating results.
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+Tools: Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Jupyter.
 
----
+## Also on this profile
 
-# 🎯 Skills Demonstrated
+- [power-bi-analytics-portfolio](https://github.com/Ibrahim-Al-Jid/power-bi-analytics-portfolio): five Power BI projects with cleaned data, DAX measures and dashboards.
 
-- End-to-End Machine Learning Workflow
-- Data Cleaning & Feature Engineering
-- Handling Imbalanced Data
-- Dimensionality Reduction
-- Model Evaluation & Performance Comparison
-- Business Insight Extraction
+## About
 
----
+Maintained by [Ibrahim Hamdy](https://github.com/Ibrahim-Al-Jid). [Zeinab Ahmed](https://github.com/ZeinbAhmed21) is a collaborator on this repository.
 
-# 👤 Authors
-- Ibrahim Hamdy
-- Zeinab Ahmed
-
-# LinkedIn Profiles
-- Ibrahim LinkedIn: https://www.linkedin.com/in/ibrahim-hamdy-83a964292
-- Zeinab LinkedIn: https://www.linkedin.com/in/zeinb-ahmed-343019357
+New projects get added here as they are finished. Released under the [MIT License](LICENSE).
